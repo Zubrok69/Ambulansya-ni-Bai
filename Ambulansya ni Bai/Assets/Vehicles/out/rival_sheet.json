@@ -1,0 +1,34 @@
+{
+ "frames": {
+  "rival_ambulance": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 62
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 62
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 62
+   }
+  }
+ },
+ "meta": {
+  "app": "pxl",
+  "image": "rival_sheet.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 34,
+   "h": 62
+  },
+  "scale": "1"
+ }
+}

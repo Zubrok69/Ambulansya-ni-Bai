@@ -1,0 +1,194 @@
+{
+ "frames": {
+  "ocean_wave_0": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   }
+  },
+  "ocean_wave_1": {
+   "frame": {
+    "x": 49,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   }
+  },
+  "ocean_wave_2": {
+   "frame": {
+    "x": 98,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   }
+  },
+  "ocean_wave_3": {
+   "frame": {
+    "x": 0,
+    "y": 49,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   }
+  },
+  "cone_amber_0": {
+   "frame": {
+    "x": 49,
+    "y": 49,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   }
+  },
+  "cone_amber_1": {
+   "frame": {
+    "x": 68,
+    "y": 49,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   }
+  },
+  "barricade_0": {
+   "frame": {
+    "x": 0,
+    "y": 98,
+    "w": 50,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 20
+   }
+  },
+  "barricade_1": {
+   "frame": {
+    "x": 51,
+    "y": 98,
+    "w": 50,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 20
+   }
+  },
+  "market_banner": {
+   "frame": {
+    "x": 102,
+    "y": 98,
+    "w": 96,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 28
+   }
+  }
+ },
+ "meta": {
+  "app": "pxl",
+  "image": "world_extras.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 198,
+   "h": 126
+  },
+  "scale": "1"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "frames": {
+  "hud_scoreboard_frame": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 164,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 164,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 164,
+    "h": 20
+   }
+  },
+  "hud_turbo_frame": {
+   "frame": {
+    "x": 165,
+    "y": 0,
+    "w": 76,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 16
+   }
+  },
+  "hud_turbo_fill": {
+   "frame": {
+    "x": 0,
+    "y": 21,
+    "w": 56,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 8
+   }
+  }
+ },
+ "meta": {
+  "app": "pxl",
+  "image": "shift_hud.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 241,
+   "h": 29
+  },
+  "scale": "1"
+ }
+}

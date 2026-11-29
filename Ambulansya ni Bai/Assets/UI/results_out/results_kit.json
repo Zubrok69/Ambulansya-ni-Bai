@@ -1,0 +1,174 @@
+{
+ "frames": {
+  "results_panel": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 218,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 218,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 218,
+    "h": 144
+   }
+  },
+  "banner_victory": {
+   "frame": {
+    "x": 220,
+    "y": 0,
+    "w": 138,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 18
+   }
+  },
+  "banner_draw": {
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 138,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 18
+   }
+  },
+  "banner_defeat": {
+   "frame": {
+    "x": 0,
+    "y": 146,
+    "w": 138,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 18
+   }
+  },
+  "rank_s": {
+   "frame": {
+    "x": 140,
+    "y": 146,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   }
+  },
+  "rank_a": {
+   "frame": {
+    "x": 172,
+    "y": 146,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   }
+  },
+  "rank_b": {
+   "frame": {
+    "x": 0,
+    "y": 178,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   }
+  },
+  "rank_c": {
+   "frame": {
+    "x": 32,
+    "y": 178,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   }
+  }
+ },
+ "meta": {
+  "app": "pxl",
+  "image": "results_kit.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 498,
+   "h": 208
+  },
+  "scale": "1"
+ }
+}

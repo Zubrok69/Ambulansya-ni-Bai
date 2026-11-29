@@ -1,0 +1,106 @@
+{
+ "frames": {
+  "turbo_flame_0": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 26
+   },
+   "duration": 63
+  },
+  "turbo_flame_1": {
+   "frame": {
+    "x": 19,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 26
+   },
+   "duration": 63
+  },
+  "turbo_flame_2": {
+   "frame": {
+    "x": 0,
+    "y": 27,
+    "w": 18,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 26
+   },
+   "duration": 63
+  },
+  "turbo_flame_3": {
+   "frame": {
+    "x": 19,
+    "y": 27,
+    "w": 18,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 26
+   },
+   "duration": 63
+  }
+ },
+ "meta": {
+  "app": "pxl",
+  "image": "turbo_effect.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 37,
+   "h": 53
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "turbo_flame",
+    "from": 0,
+    "to": 3,
+    "direction": "forward"
+   }
+  ]
+ }
+}

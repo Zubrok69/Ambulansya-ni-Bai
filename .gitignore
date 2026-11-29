@@ -1,0 +1,36 @@
+# Visual Studio & Build Artifacts
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+# Intermediate & Compiled Binaries
+Ambulans.fa89b7e5/
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog/
+*.lastbuildstate
+*.recipe
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Runtime / Local User Data
+highscores.txt
+
+# pxl Preview Artifacts
+**/_preview/
